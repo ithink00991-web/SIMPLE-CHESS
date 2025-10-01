@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    background-color: #f0f0f0;
+}
+
+#chess-board {
+    display: grid;
+    grid-template-columns: repeat(8, 50px);
+    grid-template-rows: repeat(8, 50px);
+    border: 2px solid #333;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.square {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.light {
+    background-color: #f0d9b5;
+}
+
+.dark {
+    background-color: #b58863;
+}
+
+.selected {
+    background-color: yellow;
+    box-sizing: border-box;
+    border: 2px solid rgb(0, 0, 0);
+}
+
+.possible-move {
+    background-color: rgb(89, 234, 89);
+    border: 2px solid #2e8b57;              
+    box-sizing: border-box;
+    transition: background 0.2s, border 0.2s;
+}
+
+.last-move {
+    background-color: rgba(255, 255, 0, 0.5);
+    box-shadow: inset 0 0 0 3px #ffcc00;
+}
